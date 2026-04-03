@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:converters="clr-namespace:BankingApp.Converters"
+             x:Class="BankingApp.App">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <converters:AmountToColorConverter x:Key="AmountToColorConverter" />
+            <converters:CardNumberConverter x:Key="CardNumberConverter" />
+            <converters:PercentageConverter x:Key="PercentageConverter" />
+
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
